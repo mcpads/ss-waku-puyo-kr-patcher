@@ -1,0 +1,17 @@
+{
+  "default": "assets/fonts/MaplestoryLight.ttf",
+  "glyph_size": 14,
+  "csfont": "assets/fonts/Galmuri11.ttf",
+  "csmes": "assets/fonts/dalmoori.ttf",
+  "save16": "assets/fonts/Galmuri11.ttf",
+  "save256": "assets/fonts/dalmoori.ttf",
+  "rank96": "assets/fonts/MaplestoryBold.ttf",
+  "rank32": null,
+  "rank64": "assets/fonts/dalmoori.ttf",
+  "rank48": "assets/fonts/dalmoori.ttf",
+  "menu1s_64": "assets/fonts/Galmuri9.ttf",
+  "menu1s_56": "assets/fonts/Galmuri9.ttf",
+  "stage48": "assets/fonts/MaplestoryBold.ttf",
+  "worlds2": "assets/fonts/MaplestoryLight.ttf",
+  "font16s": "assets/fonts/dalmoori.ttf"
+}

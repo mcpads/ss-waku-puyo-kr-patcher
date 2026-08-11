@@ -1,0 +1,14 @@
+/target/
+/out/
+/roms/
+/assets/fonts/
+/assets/spr_override/
+/assets/translations/
+*.bin
+!assets/worlds2_bg.bin
+*.cue
+*.bps
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc

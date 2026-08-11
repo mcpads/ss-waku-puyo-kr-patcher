@@ -1,0 +1,262 @@
+{
+  "schema": "wakuwaku-puyo-seq-appendix-policy-v2",
+  "files": [
+    {
+      "file": "BTL_GA.SEQ",
+      "original_decompressed_size": "0x1F60",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x0240" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x024E" }
+      ]
+    },
+    {
+      "file": "BTL_GR.SEQ",
+      "original_decompressed_size": "0x2230",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x0240" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x024E" }
+      ]
+    },
+    {
+      "file": "BTL_GS.SEQ",
+      "original_decompressed_size": "0x1F50",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x0240" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x024E" }
+      ]
+    },
+    {
+      "file": "DOKI_GA.SEQ",
+      "original_decompressed_size": "0x27A0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x02D0" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x02E4" },
+        { "pointer_field_offset": "0x0198", "source_target_offset": "0x02EE" }
+      ]
+    },
+    {
+      "file": "DOKI_GR.SEQ",
+      "original_decompressed_size": "0x2770",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x02D0" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x02E4" },
+        { "pointer_field_offset": "0x0198", "source_target_offset": "0x02EE" }
+      ]
+    },
+    {
+      "file": "DOKI_GS.SEQ",
+      "original_decompressed_size": "0x2650",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x02D0" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x02E4" },
+        { "pointer_field_offset": "0x0198", "source_target_offset": "0x02EE" }
+      ]
+    },
+    {
+      "file": "FIRE_GA.SEQ",
+      "original_decompressed_size": "0x1F30",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0370" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x038A" },
+        { "pointer_field_offset": "0x0238", "source_target_offset": "0x03A8" }
+      ]
+    },
+    {
+      "file": "FIRE_GR.SEQ",
+      "original_decompressed_size": "0x1E60",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0370" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x038A" },
+        { "pointer_field_offset": "0x0238", "source_target_offset": "0x03A8" }
+      ]
+    },
+    {
+      "file": "FIRE_GS.SEQ",
+      "original_decompressed_size": "0x1DE0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0370" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x038A" },
+        { "pointer_field_offset": "0x0238", "source_target_offset": "0x03A8" }
+      ]
+    },
+    {
+      "file": "HARA_GA.SEQ",
+      "original_decompressed_size": "0x1320",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0058", "source_target_offset": "0x0220" },
+        { "pointer_field_offset": "0x00E8", "source_target_offset": "0x022E" }
+      ]
+    },
+    {
+      "file": "HARA_GR.SEQ",
+      "original_decompressed_size": "0x12F0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0058", "source_target_offset": "0x0220" },
+        { "pointer_field_offset": "0x00E8", "source_target_offset": "0x022E" }
+      ]
+    },
+    {
+      "file": "HARA_GS.SEQ",
+      "original_decompressed_size": "0x1230",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0058", "source_target_offset": "0x0220" },
+        { "pointer_field_offset": "0x00E8", "source_target_offset": "0x022E" }
+      ]
+    },
+    {
+      "file": "HOROR_GA.SEQ",
+      "original_decompressed_size": "0x22E0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x02E0" },
+        { "pointer_field_offset": "0x01A8", "source_target_offset": "0x0300" }
+      ]
+    },
+    {
+      "file": "HOROR_GR.SEQ",
+      "original_decompressed_size": "0x1F40",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x02E0" },
+        { "pointer_field_offset": "0x01A8", "source_target_offset": "0x0300" }
+      ]
+    },
+    {
+      "file": "HOROR_GS.SEQ",
+      "original_decompressed_size": "0x1EA0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x02E0" },
+        { "pointer_field_offset": "0x01A8", "source_target_offset": "0x0300" }
+      ]
+    },
+    {
+      "file": "JUNGL_GA.SEQ",
+      "original_decompressed_size": "0x1BA0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0230" },
+        { "pointer_field_offset": "0x00F8", "source_target_offset": "0x023E" }
+      ]
+    },
+    {
+      "file": "JUNGL_GR.SEQ",
+      "original_decompressed_size": "0x1930",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0230" },
+        { "pointer_field_offset": "0x00F8", "source_target_offset": "0x023E" }
+      ]
+    },
+    {
+      "file": "JUNGL_GS.SEQ",
+      "original_decompressed_size": "0x1890",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0230" },
+        { "pointer_field_offset": "0x00F8", "source_target_offset": "0x023E" }
+      ]
+    },
+    {
+      "file": "STAR_GA.SEQ",
+      "original_decompressed_size": "0x1C40",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x0240" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x024E" }
+      ]
+    },
+    {
+      "file": "STAR_GR.SEQ",
+      "original_decompressed_size": "0x1C60",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x0240" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x024E" }
+      ]
+    },
+    {
+      "file": "STAR_GS.SEQ",
+      "original_decompressed_size": "0x1BF0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0078", "source_target_offset": "0x0240" },
+        { "pointer_field_offset": "0x0108", "source_target_offset": "0x024E" }
+      ]
+    },
+    {
+      "file": "WAKU_GA.SEQ",
+      "original_decompressed_size": "0x2550",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0088", "source_target_offset": "0x06B2" },
+        { "pointer_field_offset": "0x0098", "source_target_offset": "0x06C0" },
+        { "pointer_field_offset": "0x03A8", "source_target_offset": "0x074A" },
+        { "pointer_field_offset": "0x0588", "source_target_offset": "0x0794" },
+        { "pointer_field_offset": "0x0638", "source_target_offset": "0x07B4" }
+      ]
+    },
+    {
+      "file": "WAKU_GR.SEQ",
+      "original_decompressed_size": "0x2500",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0098", "source_target_offset": "0x06C0" },
+        { "pointer_field_offset": "0x03A8", "source_target_offset": "0x074A" },
+        { "pointer_field_offset": "0x0638", "source_target_offset": "0x07B4" }
+      ]
+    },
+    {
+      "file": "WAKU_GS.SEQ",
+      "original_decompressed_size": "0x23B0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0098", "source_target_offset": "0x06C0" },
+        { "pointer_field_offset": "0x03A8", "source_target_offset": "0x074A" },
+        { "pointer_field_offset": "0x0638", "source_target_offset": "0x07B4" }
+      ]
+    },
+    {
+      "file": "WATER_GA.SEQ",
+      "original_decompressed_size": "0x2160",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0370" },
+        { "pointer_field_offset": "0x01A8", "source_target_offset": "0x0394" },
+        { "pointer_field_offset": "0x0238", "source_target_offset": "0x039E" }
+      ]
+    },
+    {
+      "file": "WATER_GR.SEQ",
+      "original_decompressed_size": "0x20D0",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0370" },
+        { "pointer_field_offset": "0x01A8", "source_target_offset": "0x0394" },
+        { "pointer_field_offset": "0x0238", "source_target_offset": "0x039E" }
+      ]
+    },
+    {
+      "file": "WATER_GS.SEQ",
+      "original_decompressed_size": "0x1B70",
+      "terminator": "0xFF00",
+      "fields": [
+        { "pointer_field_offset": "0x0068", "source_target_offset": "0x0370" },
+        { "pointer_field_offset": "0x01A8", "source_target_offset": "0x0394" },
+        { "pointer_field_offset": "0x0238", "source_target_offset": "0x039E" }
+      ]
+    }
+  ]
+}
